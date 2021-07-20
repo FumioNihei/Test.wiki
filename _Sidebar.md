@@ -1,5 +1,3 @@
 
-- [[test]]
-- [[test2]]
-- [test](./test.md)
-- [test2](./test2.md)
+- [test](https://github.com/FumioNihei/Test/wiki/test.md)
+- [test2](https://github.com/FumioNihei/Test/wiki/test2.md)
