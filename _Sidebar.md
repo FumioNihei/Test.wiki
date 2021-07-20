@@ -5,6 +5,6 @@
 
 
 # cats
-- [cat](https://github.com/FumioNihei/Test/wiki/cat)
-- [cat2](https://github.com/FumioNihei/Test/wiki/cat2)
+- [日本語ページ](https://github.com/FumioNihei/Test/wiki/日本語ページ)
+- [違う場合](https://github.com/FumioNihei/Test/wiki/日本語ページ)
     - [cat21](https://github.com/FumioNihei/Test/wiki/cat21)
