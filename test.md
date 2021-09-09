@@ -9,7 +9,7 @@
 
 [[日本語ページ]]
 
-![](./images/pen.png)
+![](https://github.com/FumioNihei/Test/blob/master/wiki/contents/images/pen.png)
 
 # 接続の仕方
 
